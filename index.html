@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>WeatherNow | Live Weather</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="card">
+
+        <div class="header">
+
+            <h1>🌤 WeatherNow</h1>
+
+            <p>Live Weather Forecast</p>
+
+        </div>
+
+        <div class="search">
+
+            <input
+                type="text"
+                id="search-box"
+                placeholder="Search any city...">
+
+            <button id="search-btn">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+            </button>
+
+        </div>
+
+        <p class="error">
+            <i class="fa-solid fa-circle-exclamation"></i>
+            City not found
+        </p>
+
+        <div class="weather">
+
+            <p class="date"></p>
+
+            <img
+                src="images/clear.png"
+                class="weather-icon"
+                alt="Weather Icon">
+
+            <h1 class="temp">22°C</h1>
+
+            <h2 class="city">Hyderabad</h2>
+
+            <h3 class="country">IN</h3>
+
+            <p class="description">
+                Clear Sky
+            </p>
+
+            <div class="extra-details">
+
+                <div class="box">
+
+                    <i class="fa-solid fa-temperature-three-quarters"></i>
+
+                    <span>Feels Like</span>
+
+                    <h4 class="feels-like">22°C</h4>
+
+                </div>
+
+                <div class="box">
+
+                    <i class="fa-solid fa-gauge-high"></i>
+
+                    <span>Pressure</span>
+
+                    <h4 class="pressure">1012 hPa</h4>
+
+                </div>
+
+                <div class="box">
+
+                    <i class="fa-solid fa-eye"></i>
+
+                    <span>Visibility</span>
+
+                    <h4 class="visibility">10 km</h4>
+
+                </div>
+
+            </div>
+
+            <div class="details">
+
+                <div class="col">
+
+                    <img src="images/humidity.png">
+
+                    <div>
+
+                        <p class="humidity">50%</p>
+
+                        <span>Humidity</span>
+
+                    </div>
+
+                </div>
+
+                <div class="col">
+
+                    <img src="images/wind.png">
+
+                    <div>
+
+                        <p class="wind">15 km/h</p>
+
+                        <span>Wind Speed</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="footer">
+
+                <p>
+
+                    <i class="fa-solid fa-cloud"></i>
+
+                    Powered by OpenWeather API
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
